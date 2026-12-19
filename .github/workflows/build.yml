@@ -25,8 +25,11 @@ jobs:
     steps:
       - name: Latest Stash release
         id: version
+        env:
+          # Authenticated requests avoid the 60 req/h anonymous limit shared by hosted runners (HTTP 403).
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          tag=$(curl -fsSL https://api.github.com/repos/stashapp/stash/releases/latest | jq -re .tag_name)
+          tag=$(curl -fsSL -H "Authorization: Bearer $GH_TOKEN" https://api.github.com/repos/stashapp/stash/releases/latest | jq -re .tag_name)
           echo "stash=${tag#v}" >> "$GITHUB_OUTPUT"
           echo "image=ghcr.io/${GITHUB_REPOSITORY,,}" >> "$GITHUB_OUTPUT"
 
