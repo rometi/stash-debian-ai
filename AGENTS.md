@@ -10,6 +10,7 @@ Read `docs/status.md` first, then only what your task needs: `docs/index.md` lis
 | `Dockerfile` | The image. Stays at the repository root, not in `sources/` (same exception as rom's infrastructure repositories: see `docs/decisions/`) |
 | `.github/workflows/build.yml` | The only workflow: decides whether to build, then builds and pushes to GHCR |
 | `README.md` | Public description and usage of the image |
+| `LICENSE` | GNU AGPL-3.0, like Stash |
 | `CHANGELOG.md` | What each change brought, newest first, dated (no version numbers of its own) |
 | `docs/` | Maintainer documentation (in English): `status.md`, `backlog.md`, `index.md`, then `tech/`, `decisions/`, `history/` |
 

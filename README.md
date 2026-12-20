@@ -23,6 +23,10 @@ GitHub Actions checks for the latest Stash release every day and only publishes 
 The image is also rebuilt on the 1st of each month to pick up Debian security updates, and on every push to `main` that changes more than documentation.
 Published tags: `latest` and `vX.Y.Z`.
 
+## License
+
+[GNU AGPL-3.0](LICENSE), like Stash.
+
 ## Maintenance
 
 Maintainer documentation (how the build decides, decisions, backlog) is in [`docs/`](docs/index.md); see also [`CHANGELOG.md`](CHANGELOG.md).

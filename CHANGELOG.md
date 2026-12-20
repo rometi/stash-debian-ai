@@ -3,6 +3,7 @@
 What each change to the image and its build brought, newest first. The repository has no version numbers of its own (image tags follow Stash releases): entries are dated.
 
 ## 2026-12-20
+- `LICENSE` added: GNU AGPL-3.0, the license of Stash and the one the image label already declared.
 - Build workflow: pushes that only change documentation (`**.md`, `docs/**`) no longer trigger a build, so they no longer republish `latest`.
 - Repository brought to rom's standard project convention: `AGENTS.md` (with `CLAUDE.md` linking to it) and maintainer documentation in `docs/` (status, backlog, image and build references, decisions, history). The image itself is unchanged.
 
