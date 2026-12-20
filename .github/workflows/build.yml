@@ -1,7 +1,7 @@
 # Builds and publishes the image to GHCR:
 # - daily, only when a new Stash release is out;
 # - on the 1st of each month, to pick up Debian security updates;
-# - on every push to main, or on demand ("Run workflow" button).
+# - on every push to main that changes more than documentation, or on demand ("Run workflow" button).
 name: build
 
 on:
@@ -9,6 +9,10 @@ on:
     - cron: "17 4 * * *"
   push:
     branches: [main]
+    # A push that only touches documentation does not rebuild or republish the image.
+    paths-ignore:
+      - "**.md"
+      - "docs/**"
   workflow_dispatch:
 
 permissions:

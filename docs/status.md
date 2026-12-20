@@ -10,6 +10,7 @@ Status: current (2026-12-20)
 - Maintainer documentation mirrored read-only to rom's shared notes (`Files-shared/projects/stash-debian-ai/repo-mirror/` on pCloud) from a local clone, hourly; the mirror copies the local `main` branch, so pull that clone after pushing from elsewhere.
 
 ## Last delivered
+- 2026-12-20: documentation-only pushes no longer trigger a build.
 - 2026-12-20: repository brought to the standard convention (`AGENTS.md`, `docs/`); changelog added.
 - 2026-12-19: release lookup authenticated (fixes nightly HTTP 403); actions bumped to Node 24 releases.
 - 2026-10-26: project translated to English; superseded builds cancelled.

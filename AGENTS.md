@@ -25,7 +25,7 @@ Read `docs/status.md` first, then only what your task needs: `docs/index.md` lis
 Do not read `docs/history/` unless your task is about the past.
 
 ## Rules of this project
-- **Every push to `main` runs a full build and republishes `latest`.** Group changes into as few pushes as possible; check the run afterwards (`gh run list -R rometi/stash-debian-ai`).
+- **Every push to `main` that changes more than documentation runs a full build and republishes `latest`.** A push touching only `**.md` or `docs/**` is ignored by the workflow (`paths-ignore`). Group changes into as few pushes as possible; check the run afterwards (`gh run list -R rometi/stash-debian-ai`).
 - `main` is protected by the ruleset `protect-default-branch`: no force push, no deletion. Never try to work around it.
 - The repository is public: no secrets, no personal data, nothing about rom's machines or the content of his Stash library.
 - Everything is in English: code, comments, commits, `README.md`, `CHANGELOG.md` and `docs/` (decision of 2026-12-20, see `docs/decisions/`).

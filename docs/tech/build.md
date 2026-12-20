@@ -7,7 +7,7 @@ Status: current (2026-12-20)
 | Trigger | When | Builds |
 |---|---|---|
 | `schedule` | every day at 04:17 UTC | only if `v<latest stash>` is not yet on GHCR, or if the day is the 1st of the month (Debian security updates) |
-| `push` | every push to `main` | always (full build, republishes `latest`) |
+| `push` | every push to `main`, except when every changed file is documentation (`**.md`, `docs/**`, via `paths-ignore`) | always (full build, republishes `latest`) |
 | `workflow_dispatch` | "Run workflow" button, or `gh workflow run build -R rometi/stash-debian-ai` | always |
 
 `concurrency: build` with `cancel-in-progress`: a new run cancels the one it supersedes.

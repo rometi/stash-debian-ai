@@ -20,7 +20,7 @@ Replace `stashapp/stash:latest` with `ghcr.io/rometi/stash-debian-ai:latest`; no
 ## Updates
 
 GitHub Actions checks for the latest Stash release every day and only publishes an image when it is new.
-The image is also rebuilt on the 1st of each month to pick up Debian security updates.
+The image is also rebuilt on the 1st of each month to pick up Debian security updates, and on every push to `main` that changes more than documentation.
 Published tags: `latest` and `vX.Y.Z`.
 
 ## Maintenance
